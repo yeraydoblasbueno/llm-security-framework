@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and results 
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code and Jupyter setup
+.vscode/
+.ipynb_checkpoints/

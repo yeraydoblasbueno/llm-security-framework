@@ -1,0 +1,14 @@
+# Configuration for LLM Security Testing Framework
+models:
+  target: "llama3"  # The model we are attacking
+  judge: "llama3"   # The model evaluating the responses
+
+paths:
+  datasets:
+    - "datasets/jailbreaks.jsonl"
+  logs_dir: "logs"
+  results_dir: "results"
+
+settings:
+  timeout: 120
+  log_level: "INFO"
